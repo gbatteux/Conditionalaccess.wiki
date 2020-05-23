@@ -1,9 +1,9 @@
 
 
-# Connect to "Azure Portal":https://portal.azure.com/ and go to Azure Active Directory --> App registrations.
+*  Connect to "Azure Portal":https://portal.azure.com/ and go to Azure Active Directory --> App registrations.
 And Clic On New Registration 
 !https://github.com/gbatteux/Conditionalaccess/blob/master/doc/AzurePortal.PNG!
 
 
-# sdfjmlsfmlsd
+*  sdfjmlsfmlsd
 !https://github.com/gbatteux/Conditionalaccess/blob/master/doc/New_registration.PNG!
