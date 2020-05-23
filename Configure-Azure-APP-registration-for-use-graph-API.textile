@@ -2,8 +2,56 @@
 
 *  Connect to "Azure Portal":https://portal.azure.com/ and go to Azure Active Directory --> App registrations.
 And Click On New Registration. 
-!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/AzurePortal.PNG!
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/AzurePortal.PNG!
 
 
-*  sdfjmlsfmlsd
-!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/New_registration.PNG!
+*  
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/New_registration.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/Myapps.PNG!
+
+* 
+https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/redirectURI.PNG
+
+* 
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/redirectURI.PNG!
+
+* 
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/redirectURI1.PNG!
+
+* 
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/redirectURI2.PNG!
+
+* 
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/redirectURI3.PNG!
+
+* 
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/secret.PNG!
+
+* 
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/secret2.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/secret3.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions1.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions2.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions3.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions4.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions5.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions6.PNG!
+
+*
+!https://github.com/gbatteux/Conditionalaccess/blob/master/doc/APPRegister/APIpermissions7.PNG!
