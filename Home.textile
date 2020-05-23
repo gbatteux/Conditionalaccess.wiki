@@ -1,4 +1,4 @@
 Welcome to the Conditionalaccess wiki! All related documentation will be published here.
 
 
-* 
+* "https://github.com/gbatteux/Conditionalaccess/wiki/Configure-Azure-APP-registration-for-use-graph-API":Configure-Azure-APP-registration-for-use-graph-API
